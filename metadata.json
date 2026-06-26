@@ -1,0 +1,6 @@
+{
+  "name": "Thejus English Medium School",
+  "description": "School Management System for Thejus English Medium School featuring a public portal and an integrated admin system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
